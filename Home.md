@@ -1,4 +1,4 @@
-**Tatting Design made easy with this tool**
+**TADES - <ins>Ta</ins>tting <ins>Des</ins>ign made easy with this tool!**
 
 Via short textual description a graphical output is given. This output shows a manual for tatting objects - other names are: _Occhi_, _Frivolité _or in German: _Schiffchenspitze_.
 
