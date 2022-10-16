@@ -51,3 +51,11 @@ When we now add a new figure consisting of above defined figure F1 several times
 `Z:F1 F1{30} F1{60} F1{90} F1{120} F1{150} F1{180} F1{210} F1{240} F1{270} F1{300} F1{330}`
 
 <kbd>![figure1](https://user-images.githubusercontent.com/78655500/196034169-38ad07fb-fec7-45dc-ad07-9f3c40598daf.png)</kbd>
+
+Output can be done with colors:
+
+`Z1(650,300){color=blue}:Z`
+
+`Z2(650,300){color=red}:F1`
+
+<kbd>![figure2](https://user-images.githubusercontent.com/78655500/196034273-a08f8c74-9a1d-4c20-bada-b53ad341c01c.png)</kbd>
