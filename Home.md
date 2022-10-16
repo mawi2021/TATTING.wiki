@@ -16,8 +16,20 @@ As a sample, the following lines would show such a ring:
 
 <kbd>![ring0](https://user-images.githubusercontent.com/78655500/196032781-093d51a2-1f84-41e6-b13d-34303d217598.png)</kbd>
 
-If you want to get a ring that is more similar to a circle ore thinner, add a value in brackets giving the angle of the ring in degree, meaning an integer value between 1 and 179. As example, the following image bases on an angle of 80 degrees:
+If you want to get a ring that is more similar to a circle ore a thinner ring, add a value in brackets giving the angle of the ring in degree, meaning an integer value between 1 and 179. Default value is 60. As example, the following image bases on an angle of 80 degrees:
 
 `R1[80]:2 P 2 p 3 P 3 p 2 P 2`
 
 <kbd>![ring](https://user-images.githubusercontent.com/78655500/196032608-c973f5d4-0e47-4c28-b463-1ddd147a7848.png)</kbd>
+
+The same comes with chains:
+
+`C0:2 P 2 p 3 P 3 p 2 P 2`
+
+<kbd>![chain0](https://user-images.githubusercontent.com/78655500/196033156-55e4d226-d1f4-4cb0-87a0-2466d3f05348.png)</kbd>
+
+You can change the curvation by giving a number in brackets, which is the ratio of width divided by height as integer value starting with 2. Default value is 5. As the largest allowed ratio is, this would look like:
+
+`C1[2]:2 P 2 p 3 P 3 p 2 P 2`
+
+<kbd>![chain2](https://user-images.githubusercontent.com/78655500/196033485-09049c60-81ab-4a47-af70-984f6bf0e278.png)</kbd>
