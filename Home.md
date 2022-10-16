@@ -28,8 +28,20 @@ The same comes with chains:
 
 <kbd>![chain0](https://user-images.githubusercontent.com/78655500/196033156-55e4d226-d1f4-4cb0-87a0-2466d3f05348.png)</kbd>
 
-You can change the curvation by giving a number in brackets, which is the ratio of width divided by height as integer value starting with 2. Default value is 5. As the largest allowed ratio is, this would look like:
+You can change the curvation by giving a number in brackets, which is the ratio of width divided by height as integer value starting with 2. Default value is 5. As the smallest allowed ratio is 2, this is the largest curvation and looks like this:
 
 `C1[2]:2 P 2 p 3 P 3 p 2 P 2`
 
 <kbd>![chain2](https://user-images.githubusercontent.com/78655500/196033485-09049c60-81ab-4a47-af70-984f6bf0e278.png)</kbd>
+
+Combining rings and chains can be done via _figures_. In a _figure_ (the name may not start with "C", "R" or "TEXT") in a similar syntax existing obcjects are combined, which may be rings, chains or other previously defined figures. Example: a ring and a chain are defined. Then, both are combined in _figure _F1:
+
+`R1[80]:2 P 2 p 3 P 3 p 2 P 2`
+
+`C1[3]:2 P 2 P 2 P 2`
+
+`F1:R1 C1{15}`
+
+<kbd>![figure0](https://user-images.githubusercontent.com/78655500/196033765-44835fe2-4cfe-440f-812c-213d5a4aee5e.png)</kbd>
+
+As we can see in the example, there is a new syntax object included: curly braces. In such braces added to a ring, chain or figure, this objects is rotated by the angle (in degrees) which is described inside the braces.
