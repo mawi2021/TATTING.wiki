@@ -45,3 +45,9 @@ Combining rings and chains can be done via _figures_. In a _figure_ (the name ma
 <kbd>![figure0](https://user-images.githubusercontent.com/78655500/196033765-44835fe2-4cfe-440f-812c-213d5a4aee5e.png)</kbd>
 
 As we can see in the example, there is a new syntax object included: curly braces. In such braces added to a ring, chain or figure, this objects is rotated by the angle (in degrees) which is described inside the braces.
+
+When we now add a new figure consisting of above defined figure F1 several times with appropriate rotation, we can get a new beautiful template:
+
+`Z:F1 F1{30} F1{60} F1{90} F1{120} F1{150} F1{180} F1{210} F1{240} F1{270} F1{300} F1{330}`
+
+<kbd>![figure1](https://user-images.githubusercontent.com/78655500/196034169-38ad07fb-fec7-45dc-ad07-9f3c40598daf.png)</kbd>
